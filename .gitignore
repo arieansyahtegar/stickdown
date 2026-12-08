@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.vscode/
+error.log
+highscore.json
+assets/audio/
